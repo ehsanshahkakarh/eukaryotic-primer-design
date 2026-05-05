@@ -1,0 +1,56 @@
+# Ignore everything by default at the root level
+/*
+
+# But include .gitignore itself
+!.gitignore
+
+# But include iterative_cluster* directories
+!iterative_cluster*/
+
+# Ignore src directories completely
+iterative_cluster*/src/
+
+# Ignore blast_db directories completely
+iterative_cluster*/blast_db/
+
+# Ignore ppdesign directories completely
+iterative_cluster*/ppdesign/
+
+# Keep top-level files in iterative_cluster* directories
+!iterative_cluster*/*.md
+!iterative_cluster*/*.csv
+!iterative_cluster*/*.py
+!iterative_cluster*/*.sh
+
+# Ignore log files
+iterative_cluster*/*.log
+
+# Handle data directories - keep directory but ignore fasta files
+!iterative_cluster*/data/
+!iterative_cluster*/data/**
+iterative_cluster*/data/**/*.fasta
+iterative_cluster*/data/**/*.fa
+iterative_cluster*/data/**/*.fna
+iterative_cluster*/data/**/*.faa
+
+# Handle results directories - keep directory and all subdirectories
+!iterative_cluster*/results/
+!iterative_cluster*/results/**
+
+# Within results, ignore fasta files
+iterative_cluster*/results/**/*.fasta
+iterative_cluster*/results/**/*.fa
+iterative_cluster*/results/**/*.fna
+iterative_cluster*/results/**/*.faa
+
+# Within results, ignore other output files
+iterative_cluster*/results/**/*.blast
+iterative_cluster*/results/**/*.out
+iterative_cluster*/results/**/*.log
+
+# Handle heatmaps directories
+!iterative_cluster*/heatmaps/
+!iterative_cluster*/heatmaps/**
+iterative_cluster*/heatmaps/**/*.png
+iterative_cluster*/heatmaps/**/*.jpg
+iterative_cluster*/heatmaps/**/*.pdf
