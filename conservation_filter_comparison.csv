@@ -1,0 +1,10 @@
+Panel,Original_Top30_Cov,Filtered_Top30_Cov,Coverage_Loss,Files_Rejected_Pct,Interpretation
+Alveolata,90.04%,89.95%,-0.09%,28.7%,Negligible loss - original already optimal
+Amoebozoa,32.91%,32.91%,0.00%,29.4%,No change - low-cons primers not contributing
+Copepoda,74.91%,73.68%,-1.23%,27.8%,Minimal loss - filtering has small impact
+Discoba,72.16%,72.16%,0.00%,28.1%,No change - original already optimal
+Neocopepoda,63.80%,59.70%,-4.10%,30.2%,Moderate loss - low-cons contributed some coverage
+Rhizaria,68.62%,66.73%,-1.89%,30.5%,Small loss - filtering removes some coverage
+Sordariomyceta,44.11%,42.15%,-1.96%,31.3%,Small loss - filtering has modest impact
+Stramenopiles,61.32%,59.54%,-1.78%,32.6%,Small loss - filtering removes some coverage
+Average,63.48%,62.10%,-1.38%,29.8%,Overall minimal impact from conservation filtering

@@ -7,7 +7,11 @@
 # But include iterative_cluster* directories
 !iterative_cluster*/
 
-# Ignore src directories completely
+# Include visuals and primer_project
+!visuals/
+!primer_project/
+
+# Ignore src directories completely in iterative_cluster*
 iterative_cluster*/src/
 
 # Ignore blast_db directories completely
@@ -21,6 +25,17 @@ iterative_cluster*/ppdesign/
 !iterative_cluster*/*.csv
 !iterative_cluster*/*.py
 !iterative_cluster*/*.sh
+
+# Include root level scripts and analysis
+!build_single_panel_greedy_ec.py
+!run_greedy_all_panels.sh
+!build_greedy_conservation_filtered.py
+!run_greedy_conservation_filtered.sh
+!CONSERVATION_FILTERING_RESULTS.md
+!GREEDY_SET_COVER_METHODS.md
+!COMPREHENSIVE_METHODS_ITERATIVE_CLUSTER_PANELS.md
+!conservation_filter_comparison.csv
+!generate_all_project_heatmaps.py
 
 # Ignore log files
 iterative_cluster*/*.log
